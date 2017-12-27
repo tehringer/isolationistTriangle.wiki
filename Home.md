@@ -17,7 +17,7 @@ Administrator
 6. As a customer, you can have a list of favorite barbers. 
 7. As a barber, you can upload pictures of your haircuts and services.
 8. As a barber, you can upload information about your shop (location, prices, phone number, services, etc).
-9. As a artist, you can create an artist profile to show your work. 
+9. As a barber, you can create an artist profile to show your work. 
 10. As a barber, you are able to track sales.
 11. As a barber, you can have a contact list of customers and have a VIP list.
 12. As a barber, you can post links to personal websites 
