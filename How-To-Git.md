@@ -10,5 +10,5 @@ Git is a tool or developers to work on separate elements of the same project.
 1. In Git Bash, cd into isolationTriangle directory.
 2. Type in command "git add [files to add]".
 3. Type in command "git commit -m "[message]".
-* Make sure you add a message.
+   * Make sure you add a message.
 ## Pull
