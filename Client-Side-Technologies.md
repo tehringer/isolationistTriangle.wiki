@@ -13,4 +13,4 @@ Google Maps API and `Ng2MapModule` were utilized to provide a map component a me
 * Angular
 * HTML
 * CSS
-
+* Bootstrap
