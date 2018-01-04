@@ -9,6 +9,7 @@
 * Angular CLI
 * NPM
 
+### Database
 * Oracle 
 ## Dependencies
 ### Spring App
