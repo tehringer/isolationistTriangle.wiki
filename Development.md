@@ -5,6 +5,16 @@ The two branches to be protected at `master` and `development`. The `master bran
 ## Component Branches
 Each team member will create a branch for each of their assigned component for the project. Upon approval from the `merge-master`, then the component branch will be pushed into development branch for integration with the current working project.
 
+## Best Practices:
+* Each commit to Github should be more than five files.
+* Make sure you create workplace appropriate messages for commits and merges.
+## Push
+1. In Git Bash, cd into isolationTriangle directory.
+2. Type in command "git add [files to add]".
+3. Type in command "git commit -m "[message]".
+   * Make sure you add a message.
+## Pull
+
 ## Original user stories
 ### User Stories
 1. As a customer, you can search for the grooming services in your area.
