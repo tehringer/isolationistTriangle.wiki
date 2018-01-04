@@ -9,6 +9,7 @@ Google Maps API and `Ng2MapModule` were utilized to provide a map component a me
 
 `SuiModule` is used to assign stars to a particular Barber to represent the satisfaction of a customer.
 
+`NgGModule` is utilized in order to open modules when a particular event occurs.
 
 
 # Technologies
