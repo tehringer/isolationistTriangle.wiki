@@ -1,0 +1,1 @@
+The `master` and `development` branches are to be protected. Adding when new functionality is added to the project, checkout the most up to date version of `development` and give the new branch a name 
