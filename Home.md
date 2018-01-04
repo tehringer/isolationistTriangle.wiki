@@ -5,5 +5,4 @@ business and showcase their talents. Users can follow and like the posts of othe
 This website can also be extended to other services, like tattoo artists, salons, etc.
 ### User Roles 
 Customer,
-Barber,
-Administrator 
+Barber
