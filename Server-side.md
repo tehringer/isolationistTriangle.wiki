@@ -10,13 +10,13 @@ Maven was to used to maintain a stable build of the project and managed librarie
 ## AWS S3
 Amazon Simple Storage Service was utilized to contain the images for the profile pictures and pictures of a Barbers artwork.
 
-# Technologies
-Java
-Oracle SQL Database
-AWS RDS
-Apache Tomcat
-Maven
-Hibernate
-Spring Data
-Spring Boot
-S3
+## Technologies
+* Java
+* Oracle SQL Database
+* AWS RDS
+* Apache Tomcat
+* Maven
+* Hibernate
+* Spring Data
+* Spring Boot
+* S3
