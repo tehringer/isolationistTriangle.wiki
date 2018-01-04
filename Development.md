@@ -1,4 +1,10 @@
 # Development
+## Protected Branches
+The two branches to be protected at `master` and `development`. The `master branch` is where the main project is placed with all final revisions. The `development` branch is the branch where continuous integration is implemented where all working features will be assimilated and debugged. 
+
+## Component Branches
+Each team member will create a branch for each of their assigned component for the project. Upon approval from the `merge-master`, then the component branch will be pushed into development branch for integration with the current working project.
+
 ## Original user stories
 ### User Stories
 1. As a customer, you can search for the grooming services in your area.
