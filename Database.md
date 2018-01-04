@@ -1,3 +1,4 @@
+![](https://s3.amazonaws.com/barberharbor-artwork/ERD.png)
 # Model
 (all beans possess an id field of type Long)
 ## Appointment:
