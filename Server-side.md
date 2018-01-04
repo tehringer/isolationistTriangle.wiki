@@ -4,10 +4,10 @@ The back-end of the application is primarily is written in Java. The using utili
 ## Packages
 There were five main packages consisting of: model, controllers, repository, service, and app. The model packages contains the objects that are inserted in our the database through JPA annotations to map their attributes to the database columns. The controller packages allows access to the application through the implementation of Rest Controllers. The repository packages consists of the interfaces that extend the Java Persistence Application repository which are the where the queries for database manipulation/access. In the service class, methods are defined that interface between a controller class and performing a operation through the desired repository. Lastly, the app package contains the file to run the application. 
 
-##Maven
+## Maven
 Maven was to used to maintain a stable build of the project and managed libraries.
 
-##AWS S3
+## AWS S3
 Amazon Simple Storage Service was utilized to contain the images for the profile pictures and pictures of a Barbers artwork.
 
 # Technologies
