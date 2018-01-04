@@ -1,5 +1,26 @@
 # Model
-[[https://github.com/tehringer/isolationistTriangle/tree/development/pics.jpg|alt=db1]]
-[[https://github.com/tehringer/isolationistTriangle/tree/development/pic1.jpg|alt=db2]]
-
-# Dictionary
+(all beans possess an id field of type Long)
+## Appointment:
+* customer: User
+* barber: Barber
+* time: String
+* stylingService: StylingService
+* appointmentStatus: AppointmentStatus
+## AppointmentStatus
+* status: String 
+##  Artwork
+* barber: Barber
+* picturePath: String
+## ArtworkComment
+* artwork: Artwork
+* comment: String
+* user: User
+## Barber extends User
+shop: Shop
+website
+## BarberReview
+## ServiceType
+## Shop
+## StylingService
+## User
+## UserRole
