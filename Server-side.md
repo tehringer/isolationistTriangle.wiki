@@ -7,8 +7,6 @@ Maven was to used to maintain a stable build of the project and managed librarie
 
 Amazon Simple Storage Service was utilized to contain the images for the profile pictures and pictures of a Barbers artwork.
 
-The back-end was deployed on a RDS instance provided through Amazon Web Services.
-
 # Technologies
 Java
 Oracle SQL Database
